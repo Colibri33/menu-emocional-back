@@ -12,7 +12,7 @@ const supabase = createClient(
   process.env.SUPABASE_SERVICE_KEY
 )
 
-app.use(cors({ origin: 'http://localhost:5173' }))
+app.use(cors({ origin: 'https://menu-emocional-back.onrender.com' }))
 app.use(express.json())
 
 // ─── Health check ────────────────────────────────────────
