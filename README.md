@@ -10,7 +10,6 @@ La demo actual habla directamente con Supabase; esta API es la versión con lóg
 | POST | `/api/diagnose` | Calcula el estado de ánimo y sugiere un plato |
 | GET | `/api/menu` | Lista los platos |
 | POST | `/api/orders` | Crea un pedido |
-| GET | `/api/orders/:id` | Consulta un pedido |
 
 ## Ejecutarla
 

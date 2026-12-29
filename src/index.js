@@ -123,18 +123,6 @@ app.post('/api/orders', async (req, res) => {
   }
 })
 
-// ─── GET /api/orders/:id ──────────────────────────────────
-app.get('/api/orders/:id', async (req, res) => {
-  const { data, error } = await supabase
-    .from('orders')
-    .select('*')
-    .eq('id', req.params.id)
-    .single()
-
-  if (error) return res.status(404).json({ error: 'Pedido no encontrado' })
-  res.json(data)
-})
-
 app.listen(PORT, () => {
   console.log(`\n Menú Emocional API corriendo en http://localhost:${PORT}`)
   console.log(`Supabase: ${process.env.SUPABASE_URL ? 'conectado' : ' configura SUPABASE_URL en .env'}\n`)
